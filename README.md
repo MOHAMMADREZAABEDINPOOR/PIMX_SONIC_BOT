@@ -1,127 +1,61 @@
-<div align="center">
+<!-- PIMX README · PIMX_SONIC_BOT · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT"><img src="assets/pimx-readme/hero.svg" width="100%" alt="PIMX SONIC BOT: Search SoundCloud inside Telegram, pick the quality, get the file."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT"><img src="assets/pimx-readme/btn-x0.svg" height="52" alt="SOURCE"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>
 
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX SONIC: headphones with an animated music waveform" />
+<p align="center"><img src="assets/pimx-readme/01-toc.svg" width="100%" alt="track list"/></p>
 
-**[English](README.md) · [فارسی](README.fa.md)**
+<p align="center"><img src="assets/pimx-readme/02-story.svg" width="100%" alt="music, one message away"/></p>
 
-</div>
+<p align="center"><img src="assets/pimx-readme/03-keys.svg" width="100%" alt="four taps to a track"/></p>
 
-# 🎧 PIMX SONIC
+<p align="center"><img src="assets/pimx-readme/04-pipeline.svg" width="100%" alt="behind the buttons"/></p>
 
-A Python Telegram music/media bot using yt-dlp, asynchronous HTTP, inline controls and local persistence helpers.
+<p align="center"><img src="assets/pimx-readme/05-numbers.svg" width="100%" alt="by the numbers"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [Static artwork](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/06-platforms.svg" width="100%" alt="FFmpeg, found or fetched"/></p>
 
-| At a glance | Details |
-|:---|:---|
-| 🎧 Experience | Telegram bot and its supporting tools |
-| 🧰 Built with | `Python` |
-| 🌐 Documentation | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/07-features.svg" width="100%" alt="for the person running it"/></p>
 
-[✨ Features](#features) · [🚀 Getting started](#getting-started) · [⚙️ Configuration](#configuration) · [🌍 Deployment](#deployment)
+<p align="center"><img src="assets/pimx-readme/08-spotlight.svg" width="100%" alt="who&#x27;s listening"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/09-config.svg" width="100%" alt="knobs at the top of the file"/></p>
 
-<a id="features"></a>
+<a id="quick-start"></a>
 
-## ✨ Features
+<p align="center"><img src="assets/pimx-readme/10-quick.svg" width="100%" alt="run your own"/></p>
 
-| Area | Included capability |
-|:---|:---|
-| 📥 Delivery | Media search and URL processing |
-| ⚡ Workflow | Audio/video handling through yt-dlp |
-| ⚡ Workflow | Interactive Telegram controls |
-| 🌐 Experience | Local database and cleanup helpers |
-
-<a id="stack"></a>
-
-## 🧰 Stack
-
-| Tool | Version / source |
-|---|---|
-| Python | `standard library / source imports` |
-
-<a id="getting-started"></a>
-
-## 🚀 Getting started
-
-Python 3; a desktop/Tk installation for Tkinter or turtle examples. Tkinter is provided by the Python installation, not pip. Legacy dependencies may need a compatible Python version.
-
-```bash
-git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT.git
-cd PIMX_SONIC_BOT
-
+```sh
 python -m pip install "python-telegram-bot>=20,<23" yt-dlp aiohttp jdatetime requests beautifulsoup4
 python main2.py
 ```
 
-<a id="configuration"></a>
+<p align="center"><img src="assets/pimx-readme/11-tree.svg" width="100%" alt="what&#x27;s in the box"/></p>
 
-## ⚙️ Configuration
+<p align="center"><img src="assets/pimx-readme/12-limits.svg" width="100%" alt="before you run it"/></p>
 
-No standard environment template is defined. Standalone exercises need no external configuration; inspect any service constants or paths in the source before running.
+<p align="center"><img src="assets/pimx-readme/13-faq.svg" width="100%" alt="questions, answered"/></p>
 
-<a id="usage"></a>
+<p align="center"><img src="assets/pimx-readme/14-timeline.svg" width="100%" alt="liner notes"/></p>
 
-## 🎯 Usage
+<p align="center"><img src="assets/pimx-readme/15-activity.svg" width="100%" alt="commit waveform"/></p>
 
-Review credentials and source settings in main2.py, install the imported third-party packages and ensure FFmpeg is available for audio processing. Start the script and use the bot menu.
+<p align="center"><img src="assets/pimx-readme/16-related.svg" width="100%" alt="the next record"/></p>
 
-<a id="project-structure"></a>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SAVE_BOT"><img src="assets/pimx-readme/btn-rel0.svg" height="46" alt="PIMX SAVE BOT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLAY_BOT"><img src="assets/pimx-readme/btn-rel1.svg" height="46" alt="PIMX PLAY BOT"/></a>
+</p>
 
-## 🗂️ Project structure
+<p align="center"><img src="assets/pimx-readme/17-credits.svg" width="100%" alt="credits &amp; licence"/></p>
 
-| Path | Role |
-|---|---|
-| [`assets/`](assets/) | Brand/media/README assets |
-| [`main2.py`](main2.py) | Project entry/configuration file |
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.svg" width="100%" alt="Part of the PIMX family"/></a></p>
 
-<a id="commands-and-checks"></a>
-
-## 🧪 Commands and checks
-
-No automated test command is declared in a manifest. Verify behavior through a local example run.
-
-<a id="deployment"></a>
-
-## 🌍 Deployment
-
-Host a long-running bot process with environment secrets and private storage. Run a single polling instance. Check network access and dependency compatibility on the host.
-
-<a id="limitations"></a>
-
-## 📌 Limitations
-
-Provider extractors and Telegram upload limits constrain delivery. Some bootstrap code downloads external utilities. A dependency manifest is absent, so the suggested install list is a starting point.
-
-<a id="troubleshooting"></a>
-
-## 🛠️ Troubleshooting
-
-- Authentication/provider errors: verify credentials and selected model/provider.
-- No Telegram updates: check polling/webhook mode and concurrent bot instances.
-- Missing dependencies: use the declared manifest or inspect imports if no manifest is provided.
-
-<a id="contributing"></a>
-
-## 🤝 Contributing
-
-Create a focused branch, verify the affected behavior and explain the change clearly. Keep private data, build outputs and local databases out of commits.
-
-<a id="license"></a>
-
-## 📄 License
-
-No repository-level license file is included in this snapshot. Public visibility alone does not grant reuse rights; contact the repository owner for terms.
-
----
-
-Part of **PIMX** · Documentation in English and Persian.
-
----
-
-<div align="center">
-
-🎧 **PIMX SONIC** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.svg" height="52" alt="PIMX"/></a>
+  <a href="README.fa.md"><img src="assets/pimx-readme/btn-lang.svg" height="52" alt="PERSIAN VERSION"/></a>
+</p>

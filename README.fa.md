@@ -1,135 +1,69 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX SONIC: headphones with an animated music waveform" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 🎧 PIMX SONIC
+<!-- PIMX README · PIMX_SONIC_BOT · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX SONIC BOT: داخل تلگرام از SoundCloud جست‌وجو کن، کیفیت رو انتخاب کن، فایل رو بگیر."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-ربات موسیقی و رسانه تلگرام با Python، yt-dlp، HTTP ناهمگام، دکمه تعاملی و ابزار ذخیره‌سازی محلی.
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="فهرست آهنگ‌ها"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="موسیقی، به فاصله‌ی یک پیام"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 🎧 تجربه | ربات تلگرام و ابزارهای همراه آن |
-| 🧰 فناوری | `Python` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/03-keys.fa.svg" width="100%" alt="چهار لمس تا آهنگ"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/04-pipeline.fa.svg" width="100%" alt="پشت دکمه‌ها"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/05-numbers.fa.svg" width="100%" alt="به زبان عدد"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/06-platforms.fa.svg" width="100%" alt="FFmpeg، پیدا یا نصب"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/07-features.fa.svg" width="100%" alt="برای کسی که اجراش می‌کنه"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| 📥 دریافت | جست‌وجوی رسانه و پردازش لینک |
-| ⚡ روند کار | پردازش صدا و ویدیو با yt-dlp |
-| ⚡ روند کار | کنترل تعاملی تلگرام |
-| 🌐 تجربه کاربری | ابزار دیتابیس محلی و پاک‌سازی |
+<p align="center"><img src="assets/pimx-readme/08-spotlight.fa.svg" width="100%" alt="کی داره گوش می‌ده"/></p>
 
-<a id="پشته-فنی"></a>
+<p align="center"><img src="assets/pimx-readme/09-config.fa.svg" width="100%" alt="پیچ‌های بالای فایل"/></p>
 
-## 🧰 پشته فنی
+<a id="quick-start"></a>
 
-| ابزار | نسخه یا منبع |
-|---|---|
-| Python | `standard library / source imports` |
-
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Python 3 و محیط دسکتاپ برای پروژه‌های Tkinter/Turtle؛ Tkinter از اجزای نصب Python است و با pip نصب نمی‌شود. برای وابستگی‌های قدیمی از نسخه Python سازگار استفاده کنید.
+<p align="center"><img src="assets/pimx-readme/10-quick.fa.svg" width="100%" alt="ربات خودت رو اجرا کن"/></p>
 
 <div dir="ltr">
 
-```bash
-git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SONIC_BOT.git
-cd PIMX_SONIC_BOT
-
+```sh
 python -m pip install "python-telegram-bot>=20,<23" yt-dlp aiohttp jdatetime requests beautifulsoup4
 python main2.py
 ```
 
 </div>
 
-<a id="تنظیمات"></a>
+<p align="center"><img src="assets/pimx-readme/11-tree.fa.svg" width="100%" alt="داخل مخزن چی هست"/></p>
 
-## ⚙️ تنظیمات
+<p align="center"><img src="assets/pimx-readme/12-limits.fa.svg" width="100%" alt="قبل از اجرا بدون"/></p>
 
-فایل محیط استاندارد تعریف نشده است. برای تمرین‌های مستقل تنظیم خارجی لازم نیست؛ اگر در کد ثابت‌های سرویس یا مسیر وجود دارد، آن‌ها را پیش از اجرا بررسی کنید.
+<p align="center"><img src="assets/pimx-readme/13-faq.fa.svg" width="100%" alt="پرسش و پاسخ"/></p>
 
-<a id="استفاده"></a>
+<p align="center"><img src="assets/pimx-readme/14-timeline.fa.svg" width="100%" alt="یادداشت‌های آلبوم"/></p>
 
-## 🎯 استفاده
+<p align="center"><img src="assets/pimx-readme/15-activity.fa.svg" width="100%" alt="موج کامیت‌ها"/></p>
 
-اعتبارنامه و تنظیم منبع main2.py را بررسی، پکیج‌های واردشده را نصب و FFmpeg را برای صدا آماده کنید. فایل را اجرا و از منوی ربات استفاده کنید.
+<p align="center"><img src="assets/pimx-readme/16-related.fa.svg" width="100%" alt="صفحه‌ی بعدی"/></p>
 
-<a id="ساختار-پروژه"></a>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_SAVE_BOT"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX SAVE BOT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLAY_BOT"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX PLAY BOT"/></a>
+</p>
 
-## 🗂️ ساختار پروژه
+<p align="center"><img src="assets/pimx-readme/17-credits.fa.svg" width="100%" alt="اعتبار و مجوز"/></p>
 
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`main2.py`](main2.py) | فایل ورودی یا تنظیم پروژه |
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-فرمان آزمون خودکار در manifest تعریف نشده است. اجرای محلی و بررسی رفتار نمونه را انجام دهید.
-
-<a id="استقرار"></a>
-
-## 🌍 استقرار
-
-ربات را با فرایند پایدار، اسرار محیطی و فضای ذخیره خصوصی میزبانی کنید. تنها یک نمونه polling اجرا کنید. تنظیم شبکه و نسخه وابستگی را روی هاست بررسی کنید.
-
-<a id="محدودیت‌ها"></a>
-
-## 📌 محدودیت‌ها
-
-استخراج منبع و محدودیت آپلود تلگرام بر ارسال اثر دارند. بخشی از کد آغازین ابزار بیرونی دانلود می‌کند. فهرست وابستگی موجود نیست و دستور نصب پیشنهادی نقطه شروع است.
-
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- خطای سرویس یا ورود: اعتبارنامه و مدل و سرویس انتخابی را بررسی کنید.
-- پیام تلگرام نمی‌رسد: حالت polling و وب‌هوک و نمونه همزمان را بررسی کنید.
-- وابستگی غایب: از manifest استفاده یا در نبود آن importها را بررسی کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-🎧 **PIMX SONIC** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>
